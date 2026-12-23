@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="web/img/car.jpg" alt="Carnegie Mellon Racing's car 46 driving between orange cones" width="100%">
-</p>
-
 <h1 align="center">Sammie</h1>
 
 <p align="center">
